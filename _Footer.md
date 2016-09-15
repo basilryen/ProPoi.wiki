@@ -1,0 +1,1 @@
+![Picture of LED strip.](http://basilryen.com/PoiPhotos/1.jpg)
