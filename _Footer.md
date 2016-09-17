@@ -1,1 +1,1 @@
-![poi](basilryen.com/poiPhotos.html)
+![poi](http://basilryen.com/poiPhotos/2.jpg)
